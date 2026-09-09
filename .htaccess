@@ -1,0 +1,42 @@
+# Aumenta os limites de upload/execução do PHP só para esta pasta
+# (servidor usa mod_php/apache2handler — confirmado via _verificar_limites.php).
+# Se o Apache ignorar esse arquivo (retornar erro 500), o AllowOverride
+# dessa pasta está configurado como "None" na config do Apache, e precisa
+# ser alterado por quem administra o servidor (fora do nosso alcance por aqui).
+<IfModule mod_php.c>
+    php_value upload_max_filesize 80M
+    php_value post_max_size 90M
+    php_value max_execution_time 300
+    php_value max_input_time 300
+    php_value memory_limit 256M
+</IfModule>
+<IfModule mod_php7.c>
+    php_value upload_max_filesize 80M
+    php_value post_max_size 90M
+    php_value max_execution_time 300
+    php_value max_input_time 300
+    php_value memory_limit 256M
+</IfModule>
+<IfModule mod_php8.c>
+    php_value upload_max_filesize 80M
+    php_value post_max_size 90M
+    php_value max_execution_time 300
+    php_value max_input_time 300
+    php_value memory_limit 256M
+</IfModule>
+
+# =============================================================================
+# SEGURANÇA — bloqueia acesso direto via navegador a arquivos sensíveis e a
+# scripts de uso interno (CLI/agendador), que nunca deveriam ser abertos por
+# uma URL. Execução via linha de comando/agendador não passa pelo Apache,
+# então continua funcionando normalmente.
+# =============================================================================
+<FilesMatch "^(\.env.*|config\.php|conexao\.php|helpers\.php|dashboard_incontrol\.sql|.*\.sql|.*\.ps1|.*\.py|\.user\.ini)$">
+    Require all denied
+</FilesMatch>
+
+<FilesMatch "^(sync\.php|sincronizar_remoto\.php|gerar_relatorio_rede\.php|auto_import\.php)$">
+    Require all denied
+</FilesMatch>
+
+Options -Indexes

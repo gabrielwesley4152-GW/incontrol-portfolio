@@ -1,0 +1,20 @@
+# Credenciais e configuração local — nunca versionar
+.env
+.env.*
+!.env.example
+
+# Dados reais de produção (dumps, CSVs importados, relatórios gerados)
+*.sql
+!schema.sql
+CSV_*/
+Relatorios_*/
+
+# Perfil de navegador criado pelo download_logs.ps1
+EdgeProfile_*/
+
+# Arquivos de sistema / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
