@@ -76,6 +76,6 @@ Código publicado como portfólio: pode ser lido e estudado à vontade. Para usa
 
 ---
 
-Quer um sistema parecido para a sua empresa? **[Fale comigo](mailto:gabrielwesley4152@gmail.com)**: me conte o problema e eu digo como resolveria.
+Quer um sistema parecido para a sua empresa? Fale comigo pelo **[WhatsApp (82) 99602-1569](https://wa.me/5582996021569)** ou por **[e-mail](mailto:gabrielwesley4152@gmail.com)**: me conte o problema e eu digo como resolveria.
 
 Desenvolvido por **Gabriel Wesley**: sistemas sob medida, automação e monitoramento. Veja outros projetos no [meu perfil](https://github.com/gabrielwesley4152-GW).
