@@ -6,6 +6,10 @@ Sistema de gestão de acessos corporativos integrado a dispositivos de reconheci
 
 ![Diagrama: leituras de faciais e catracas de várias unidades até o painel de refeições](docs/diagrama.svg)
 
+## O problema
+
+Com faciais e catracas de fabricantes diferentes em várias unidades, cada equipamento guardava as leituras no próprio formato. Contar as refeições de cada turno exigia juntar exportações à mão, e a mesma pessoa podia ser contada duas vezes (leitura repetida ou cadastro duplicado no facial).
+
 ## Funcionalidades
 
 - Recepção de eventos de acesso em tempo real via *webhook* dos dispositivos faciais (protocolo Intelbras).
@@ -66,6 +70,12 @@ As contas de acesso ficam definidas diretamente no array `$usuarios_sistema` em 
 - O endpoint `receber_evento_facial.php` autentica os dispositivos apenas pelo IP de origem (os equipamentos não suportam enviar credenciais) — mantenha-o acessível apenas pela rede interna, nunca exposto diretamente à internet.
 - Sirva o sistema sempre via HTTPS.
 
-## Licença
+## Uso
 
-Este projeto é disponibilizado para fins de portfólio/estudo. Ajuste conforme a licença que desejar aplicar.
+Código publicado como portfólio: pode ser lido e estudado à vontade. Para usar numa empresa, fale comigo.
+
+---
+
+Quer um sistema parecido para a sua empresa? **[Fale comigo](mailto:gabrielwesley4152@gmail.com)**: me conte o problema e eu digo como resolveria.
+
+Desenvolvido por **Gabriel Wesley**: sistemas sob medida, automação e monitoramento. Veja outros projetos no [meu perfil](https://github.com/gabrielwesley4152-GW).
