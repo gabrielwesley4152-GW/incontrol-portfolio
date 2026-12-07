@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 580" width="960" height="580" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="seta" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="960" height="580" rx="14" fill="#0b1120"/>
+
+  <text x="32" y="46" fill="#e2e8f0" font-size="22" font-weight="700">Controle de Acesso e Refeitório</text>
+  <text x="32" y="70" fill="#94a3b8" font-size="14">Leituras de faciais e catracas de várias unidades viram um único painel de refeições, sem contagem em dobro.</text>
+
+  <!-- Fontes -->
+  <text x="32" y="104" fill="#64748b" font-size="12" font-weight="600" letter-spacing="1">DE ONDE VÊM AS LEITURAS</text>
+
+  <rect x="32" y="116" width="250" height="84" rx="10" fill="#111a2e" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="157" y="142" fill="#86efac" font-size="14" font-weight="600" text-anchor="middle">Faciais Intelbras · Unidade 1</text>
+  <text x="157" y="163" fill="#94a3b8" font-size="12" text-anchor="middle">entrada e saída</text>
+  <text x="157" y="181" fill="#94a3b8" font-size="12" text-anchor="middle">evento enviado na hora (webhook)</text>
+
+  <rect x="32" y="216" width="250" height="84" rx="10" fill="#111a2e" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="157" y="242" fill="#93c5fd" font-size="14" font-weight="600" text-anchor="middle">Servidor remoto · Unidade 2</text>
+  <text x="157" y="263" fill="#94a3b8" font-size="12" text-anchor="middle">CSV buscado por HTTP + token</text>
+  <text x="157" y="281" fill="#94a3b8" font-size="12" text-anchor="middle">para quem não tem conexão direta</text>
+
+  <rect x="32" y="316" width="250" height="70" rx="10" fill="#111a2e" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="157" y="342" fill="#c4b5fd" font-size="14" font-weight="600" text-anchor="middle">Catracas de terceiros</text>
+  <text x="157" y="363" fill="#94a3b8" font-size="12" text-anchor="middle">importação de CSV / XLSX</text>
+
+  <rect x="32" y="402" width="250" height="70" rx="10" fill="#111a2e" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="157" y="428" fill="#fcd34d" font-size="14" font-weight="600" text-anchor="middle">Software do fabricante</text>
+  <text x="157" y="449" fill="#94a3b8" font-size="12" text-anchor="middle">ponte PostgreSQL → MySQL (Python)</text>
+
+  <!-- Núcleo -->
+  <rect x="350" y="150" width="260" height="290" rx="12" fill="#0f172a" stroke="#22d3ee" stroke-width="1.5"/>
+  <text x="480" y="178" fill="#67e8f9" font-size="14" font-weight="600" text-anchor="middle">PHP 8 + MySQL</text>
+
+  <rect x="366" y="194" width="228" height="58" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+  <text x="480" y="218" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle">Deduplicação</text>
+  <text x="480" y="238" fill="#94a3b8" font-size="12" text-anchor="middle">debounce por tipo de evento</text>
+
+  <rect x="366" y="266" width="228" height="76" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+  <text x="480" y="290" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle">Regras de refeição</text>
+  <text x="480" y="310" fill="#94a3b8" font-size="12" text-anchor="middle">almoço · janta · ceia</text>
+  <text x="480" y="328" fill="#94a3b8" font-size="12" text-anchor="middle">reentrada e isenções por pessoa</text>
+
+  <rect x="366" y="356" width="228" height="58" rx="8" fill="#111a2e" stroke="#1e2a44"/>
+  <text x="480" y="380" fill="#e2e8f0" font-size="13" font-weight="600" text-anchor="middle">Mesclar cadastros duplicados</text>
+  <text x="480" y="400" fill="#94a3b8" font-size="12" text-anchor="middle">mesma pessoa com nomes diferentes</text>
+
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <line x1="282" y1="158" x2="346" y2="214" marker-end="url(#seta)"/>
+    <line x1="282" y1="258" x2="346" y2="250" marker-end="url(#seta)"/>
+    <line x1="282" y1="351" x2="346" y2="320" marker-end="url(#seta)"/>
+    <line x1="282" y1="437" x2="346" y2="400" marker-end="url(#seta)"/>
+  </g>
+
+  <!-- Saídas -->
+  <rect x="680" y="150" width="248" height="150" rx="10" fill="#111a2e" stroke="#22c55e" stroke-width="1.5"/>
+  <text x="804" y="178" fill="#86efac" font-size="15" font-weight="600" text-anchor="middle">Painel administrativo</text>
+  <text x="804" y="202" fill="#94a3b8" font-size="12" text-anchor="middle">métricas e gráficos por turno</text>
+  <text x="804" y="222" fill="#94a3b8" font-size="12" text-anchor="middle">botão "Sincronizar" ao vivo</text>
+  <text x="804" y="242" fill="#94a3b8" font-size="12" text-anchor="middle">perfis admin / operador</text>
+  <text x="804" y="262" fill="#94a3b8" font-size="12" text-anchor="middle">cada um vê só a sua unidade</text>
+  <text x="804" y="282" fill="#94a3b8" font-size="12" text-anchor="middle">exportação de relatórios</text>
+
+  <rect x="680" y="330" width="248" height="70" rx="10" fill="#111a2e" stroke="#a78bfa" stroke-width="1.5"/>
+  <text x="804" y="358" fill="#c4b5fd" font-size="14" font-weight="600" text-anchor="middle">Relatório automático</text>
+  <text x="804" y="380" fill="#94a3b8" font-size="12" text-anchor="middle">CSV na pasta de rede (agendado)</text>
+
+  <g stroke="#64748b" stroke-width="2" fill="none">
+    <line x1="610" y1="250" x2="676" y2="228" marker-end="url(#seta)"/>
+    <line x1="610" y1="350" x2="676" y2="362" marker-end="url(#seta)"/>
+  </g>
+
+  <!-- Segurança -->
+  <text x="32" y="512" fill="#e2e8f0" font-size="14" font-weight="600">Segurança</text>
+  <g font-size="12" fill="#cbd5e1">
+    <rect x="130" y="494" width="150" height="34" rx="17" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="205" y="516" text-anchor="middle">CSRF em toda escrita</text>
+    <rect x="292" y="494" width="140" height="34" rx="17" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="362" y="516" text-anchor="middle">Rate limit no login</text>
+    <rect x="444" y="494" width="160" height="34" rx="17" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="524" y="516" text-anchor="middle">Sessão expira inativa</text>
+    <rect x="616" y="494" width="130" height="34" rx="17" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="681" y="516" text-anchor="middle">Trilha de auditoria</text>
+    <rect x="758" y="494" width="170" height="34" rx="17" fill="#111a2e" stroke="#1e2a44"/>
+    <text x="843" y="516" text-anchor="middle">Webhook só na rede interna</text>
+  </g>
+  <text x="32" y="556" fill="#64748b" font-size="12">Credenciais dos bancos e dos equipamentos ficam no .env, fora do código.</text>
+</svg>

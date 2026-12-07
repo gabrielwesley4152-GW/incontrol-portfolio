@@ -4,6 +4,8 @@ Sistema de gestão de acessos corporativos integrado a dispositivos de reconheci
 
 > Este projeto foi originalmente desenvolvido como trabalho freelance para uma empresa real, integrando equipamentos de controle de acesso por reconhecimento facial ao refeitório corporativo. Nomes, unidades, credenciais, endereços IP internos e a base de dados real de produção foram removidos/generalizados nesta versão pública.
 
+![Diagrama: leituras de faciais e catracas de várias unidades até o painel de refeições](docs/diagrama.svg)
+
 ## Funcionalidades
 
 - Recepção de eventos de acesso em tempo real via *webhook* dos dispositivos faciais (protocolo Intelbras).
